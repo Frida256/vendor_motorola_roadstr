@@ -1,0 +1,32 @@
+#
+# Automatically generated file. DO NOT MODIFY
+#
+
+AB_OTA_PARTITIONS += \
+    abl \
+    aop \
+    aop_config \
+    bluetooth \
+    cpucp \
+    cpucp_dtb \
+    devcfg \
+    dsp \
+    fsg \
+    hyp \
+    keymaster \
+    logo \
+    modem \
+    prov \
+    qupfw \
+    shrm \
+    soccp_dcd \
+    soccp_debug \
+    spss \
+    spuservice \
+    storsec \
+    tz \
+    uefi \
+    uefisecapp \
+    xbl \
+    xbl_config \
+    xbl_ramdump
