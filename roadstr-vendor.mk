@@ -3415,9 +3415,11 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/roadstr/proprietary/vendor/etc/displayconfig/display_id_4630947039571902850.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947039571902850.xml \
     vendor/motorola/roadstr/proprietary/vendor/etc/displayconfig/display_id_4630947039571902851.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947039571902851.xml \
     vendor/motorola/roadstr/proprietary/vendor/etc/displayconfig/display_id_4630947075271898515.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947075271898515.xml \
+    vendor/motorola/roadstr/proprietary/vendor/etc/dolby/dax-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-default.xml \
     vendor/motorola/roadstr/proprietary/vendor/etc/hal_uuid_map_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/hal_uuid_map_config.xml \
     vendor/motorola/roadstr/proprietary/vendor/etc/init/android.hardware.biometrics.fingerprint-service-jv2.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.fingerprint-service-jv2.rc \
     vendor/motorola/roadstr/proprietary/vendor/etc/init/android.hardware.secure_element-service.qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.secure_element-service.qti.rc \
+    vendor/motorola/roadstr/proprietary/vendor/etc/init/dms-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dms-service.rc \
     vendor/motorola/roadstr/proprietary/vendor/etc/init/fingerprint-goodix.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/fingerprint-goodix.rc \
     vendor/motorola/roadstr/proprietary/vendor/etc/init/vendor.qti.camera.provider-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.camera.provider-service_64.rc \
     vendor/motorola/roadstr/proprietary/vendor/etc/libnfc-hal-st-felica.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-hal-st-felica.conf \
@@ -3954,6 +3956,7 @@ PRODUCT_PACKAGES += \
     libarcsoft_tfs_sn \
     libarcsoft_tfs_sr \
     libarcsoftpostprocservice \
+    libaudio_aidl_conversion_common_ndk_prebuilt \
     libbitmlengine \
     libbitmlenginev2 \
     libcamxcommonutils \
@@ -3982,6 +3985,10 @@ PRODUCT_PACKAGES += \
     libchinodehmeutils \
     libcom.qti.chinodeutils \
     libcommonchiutils \
+    libdapparamstorage \
+    libdlbdsservice \
+    libdlbpreg \
+    libdmshal \
     libesesbprovision \
     libgf_hal \
     libhdr10plus \
@@ -4038,10 +4045,14 @@ PRODUCT_PACKAGES += \
     libvidhance \
     nfc_nci.st21nfc.st \
     panel_als_comp_filter_roadstr \
+    libswdapaidl \
     vendor.arcsoft.hardware.camera.postproc-V2-ndk \
+    vendor.dolby.dms-V1-ndk \
+    vendor.dolby.hardware.dms@2.0 \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
     vendor.qti.hardware.fingerprint@1.0 \
+    dms-service.xml \
     secure_element-service.xml \
     vendor.arcsoft.hardware.camera.postproc.xml \
     vendor.qti.camera.aon-impl.xml \
@@ -4050,6 +4061,7 @@ PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint-service-jv \
     android.hardware.biometrics.fingerprint@2.1-goodixservice \
     android.hardware.secure_element-service.qti \
+    vendor.dolby.dms.service \
     vendor.qti.camera.provider-service_64
 
 PRODUCT_PACKAGES += \
