@@ -3956,7 +3956,6 @@ PRODUCT_PACKAGES += \
     libarcsoft_tfs_sn \
     libarcsoft_tfs_sr \
     libarcsoftpostprocservice \
-    libaudio_aidl_conversion_common_ndk_prebuilt \
     libbitmlengine \
     libbitmlenginev2 \
     libcamxcommonutils \
