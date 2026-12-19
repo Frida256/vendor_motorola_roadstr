@@ -3426,6 +3426,7 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/roadstr/proprietary/vendor/etc/libnfc-hal-st.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-hal-st.conf \
     vendor/motorola/roadstr/proprietary/vendor/etc/libnfc-nci-st-felica.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci-st-felica.conf \
     vendor/motorola/roadstr/proprietary/vendor/etc/libnfc-nci-st.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci-st.conf \
+    vendor/motorola/roadstr/proprietary/vendor/etc/media_codecs_dolby_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_dolby_audio.xml \
     vendor/motorola/roadstr/proprietary/vendor/etc/sensors/als_comp_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_config.xml \
     vendor/motorola/roadstr/proprietary/vendor/etc/sensors/als_comp_tf_boe_dc0.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_boe_dc0.config \
     vendor/motorola/roadstr/proprietary/vendor/etc/sensors/als_comp_tf_boe_dc1.config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/als_comp_tf_boe_dc1.config \
@@ -3982,9 +3983,13 @@ PRODUCT_PACKAGES += \
     libchilog \
     libchinodeevautils \
     libchinodehmeutils \
+    libcodec2_soft_ac4dec \
+    libcodec2_soft_ddpdec \
+    libcodec2_store_dolby \
     libcom.qti.chinodeutils \
     libcommonchiutils \
     libdapparamstorage \
+    libdeccfg \
     libdlbdsservice \
     libdlbpreg \
     libdmshal \
